@@ -1,0 +1,27 @@
+.but{
+background-color: #7C4EE4 !important;    
+color: white;
+}
+.purple{
+    color:  #7C4EE4 !important;
+}
+.base{
+    color: #7C4EE4 !important;
+    border-color: #7C4EE4 !important;
+
+}
+.button{
+    border-color: white;
+    color: white;
+
+}
+.two{
+background-color: #7C4EE4 !important;    
+color: white;
+width: 100px;
+height: 50px;
+
+}
+body{
+    overflow-x: hidden;
+}
